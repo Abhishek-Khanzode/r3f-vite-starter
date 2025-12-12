@@ -3,7 +3,7 @@ A minimal, modern starter template for building 3D experiences with **React**, *
 
 ---
 
-![Preview](https://raw.githubusercontent.com/yourusername/yourrepo/main/public/preview.png)
+![Preview]([https://raw.githubusercontent.com/yourusername/yourrepo/main/public/preview.png](https://github.com/Abhishek-Khanzode/r3f-vite-starter/blob/5ddcb4910fceb257d0ae7fb21eae457d9e88126f/public/preview.png))
 
 ---
 
