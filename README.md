@@ -1,12 +1,89 @@
-# React + Vite
+# 🌌 React Three Fiber Starter Template
+A minimal, modern starter template for building 3D experiences with **React**, **React Three Fiber**, **Drei**, and **Tailwind CSS**.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+---
 
-Currently, two official plugins are available:
+![Preview](https://raw.githubusercontent.com/yourusername/yourrepo/main/public/preview.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🚀 React + R3F starter setup  
+- 🎨 TailwindCSS preconfigured  
+- 🧱 Starter 3D scene with rotating cube  
+- 🌗 Ambient + directional light  
+- 🌀 OrbitControls  
+- 📁 Clean folder structure  
+- 🔧 Ready for shaders, models, physics, UI, and more  
+
+---
+
+## 📁 Folder Structure
+
+```bash
+project/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   └── Experience.jsx
+│   ├── App.css
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── .gitignore
+├── eslint.config.js
+├── index.html
+├── package-lock.json
+├── package.json
+├── README.md
+└── vite.config.js
+```
+---
+
+## 📦 Installation
+
+```bash
+npm install
+```
+
+---
+
+## ▶️ Start Development
+
+```bash
+npm run dev
+```
+
+---
+
+
+---
+
+## 🛠 Customization Ideas
+
+- Replace cube with custom model  
+- Add shaders  
+- Add physics (Rapier)  
+- Add UI using Tailwind  
+- Add scroll-based animations  
+- Convert to landing page or portfolio  
+
+---
+
+## 🏗 Production Build
+
+```bash
+npm run build
+```
+
+---
+
+## 📜 License
+MIT License
+
+---
+
+## ⭐ Support
+If you find this template helpful, please ⭐ star the repo!
